@@ -1,18 +1,65 @@
-!
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Luxury Nails USA</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #0d0d0d;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    text-align: center;
+    padding: 35px 15px;
+    background: linear-gradient(135deg, #000, #4b001e, #000);
+    border-bottom: 2px solid gold;
+}
+
+header h1 {
+    color: gold;
     font-size: 28px;
-    margin-bottom: 15px;
+}
+
+header p {
+    margin-top: 15px;
+    color: #f7d8df;
+    line-height: 1.6;
+}
+
+.hero {
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.hero h2 {
+    color: #ffb6c9;
+    font-size: 28px;
+    margin-bottom: 20px;
 }
 
 .hero p {
     color: #ddd;
-    line-height: 1.6;
+    line-height: 1.8;
 }
 
 .gallery {
-    padding: 20px;
+    padding: 25px;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    grid-template-columns: repeat(2, 1fr);
     gap: 20px;
+    max-width: 1000px;
+    margin: auto;
 }
 
 .card {
@@ -26,22 +73,39 @@
 
 .card img {
     width: 100%;
-    height: 220px;
+    height: 200px;
     object-fit: cover;
+    display: block;
 }
 
 .card h3 {
-    padding: 15px;
+    padding: 15px 8px;
     color: gold;
+    font-size: 19px;
 }
 
 footer {
     text-align: center;
-    padding: 25px;
+    padding: 25px 10px;
     background: #000;
     color: #d8b6c0;
     border-top: 1px solid gold;
     margin-top: 30px;
+}
+
+@media (max-width: 400px) {
+    .gallery {
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .card h3 {
+        font-size: 16px;
+    }
+
+    .card img {
+        height: 160px;
+    }
 }
 </style>
 </head>
@@ -55,14 +119,19 @@ footer {
 
 <section class="hero">
     <h2>Discover Your Luxury Nail Style</h2>
-    <p>Explore beautiful nail art designs created to inspire your next glamorous look.</p> 
+    <p>
+        Explore beautiful nail art designs created to inspire
+        your next glamorous look.
+    </p>
 </section>
 
 <section class="gallery">
-<div class="card">
-    <img src="images/File_0000000090188211a99207a37e07.png" alt="Luxury Nail Designs">
-    <h3>💎 New Luxury Collection</h3> 
-</div>
+
+    <div class="card">
+        <img src="images/File_0000000090188211a99207a37e07.png" alt="Luxury Nail Designs">
+        <h3>💎 New Luxury Collection</h3>
+    </div>
+
     <div class="card">
         <img src="images/ruby.png" alt="Ruby Nail Design">
         <h3>❤️ Ruby Luxury</h3>
